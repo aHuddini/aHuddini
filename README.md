@@ -11,19 +11,19 @@ California gamer and software dabbler after the 9-to-5. I build things that make
 <td align="center" width="33%">
 <a href="https://github.com/aHuddini/UniPlaySong"><img src="https://raw.githubusercontent.com/aHuddini/UniPlaySong/HEAD/docs/assets/GHdisplay.png" height="120" alt="UniPlaySong"></a><br>
 <a href="https://github.com/aHuddini/UniPlaySong"><b>UniPlaySong</b></a><br>
-<sub>Console-style music previews while you browse your Playnite library</sub><br>
+<sub>Console-style music previews in Playnite</sub><br>
 <img src="https://img.shields.io/github/downloads/aHuddini/UniPlaySong/total?label=downloads&color=2f7d32" alt="UniPlaySong downloads">
 </td>
 <td align="center" width="33%">
 <a href="https://github.com/aHuddini/ControlUp"><img src="https://raw.githubusercontent.com/aHuddini/ControlUp/HEAD/graphicassets/iconfonttitle.png" height="120" alt="ControlUp"></a><br>
 <a href="https://github.com/aHuddini/ControlUp"><b>ControlUp</b></a><br>
-<sub>Offers Playnite's fullscreen mode the moment a controller connects</sub><br>
+<sub>Auto-Start Playnite when a controller connects</sub><br>
 <img src="https://img.shields.io/github/downloads/aHuddini/ControlUp/total?label=downloads&color=2f7d32" alt="ControlUp downloads">
 </td>
 <td align="center" width="33%">
 <a href="https://github.com/aHuddini/PlayGif"><img src="https://raw.githubusercontent.com/aHuddini/PlayGif/HEAD/docs/assets/logo-animated.gif" height="120" alt="PlayGif"></a><br>
 <a href="https://github.com/aHuddini/PlayGif"><b>PlayGif</b></a><br>
-<sub>Steam trailers, GIFs and animated art inside Playnite game descriptions</sub><br>
+<sub>Steam trailers, GIFs and animated art inside Playnite</sub><br>
 <img src="https://img.shields.io/github/downloads/aHuddini/PlayGif/total?label=downloads&color=2f7d32" alt="PlayGif downloads">
 </td>
 </tr>
