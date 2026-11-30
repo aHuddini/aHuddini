@@ -1,7 +1,7 @@
 # Settings for the README cards, see https://github.com/pedrocatalao/github-cool-readme#settings
 user: aHuddini
 
-show: [summary, languages, downloads, repos]
+show: [summary, languages, downloads, streaks]
 
 # The token only has read:user, so private and organization repos can't be read anyway.
 count:
